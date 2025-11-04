@@ -1,0 +1,11 @@
+.mapContainer {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.mapContainer :global(.maplibregl-ctrl-top-right) {
+  margin-top: 1rem;
+  margin-right: 1rem;
+}
+
